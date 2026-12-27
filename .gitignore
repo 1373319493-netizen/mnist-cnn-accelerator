@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+/data/MNIST/
+/data/conv1_result.hex
+/sim/*_sim
+*.vcd
+*.fst
+*.vvp

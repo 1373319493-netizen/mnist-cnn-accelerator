@@ -1,0 +1,38 @@
+[dumpfile] "cnn.vcd"
+[timestart] 0
+[size] 1440 800
+*-27.000000 -1 1985000 160845000 445355000 485665000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[signals_width] 310
+[sst_expanded] 0
+@28
+tb_cnn_top.clk
+tb_cnn_top.rst
+tb_cnn_top.image_we
+tb_cnn_top.start
+tb_cnn_top.busy
+@200
+-Conv1
+@28
+tb_cnn_top.dut.conv1.read_en
+tb_cnn_top.dut.conv1.write_en
+tb_cnn_top.dut.conv1_done
+@200
+-Conv2
+@28
+tb_cnn_top.dut.feature_en
+tb_cnn_top.dut.conv2.write_en
+tb_cnn_top.dut.conv2_done
+@200
+-FC and Argmax
+@28
+tb_cnn_top.dut.fcread_en
+tb_cnn_top.dut.fc.score_valid
+@24
+tb_cnn_top.dut.class_id[3:0]
+@420
+tb_cnn_top.dut.score[31:0]
+tb_cnn_top.dut.argmax.max_score[31:0]
+@24
+tb_cnn_top.prediction[3:0]
+@28
+tb_cnn_top.prediction_valid
